@@ -1,13 +1,14 @@
 # Concordia Control de Plagas
 
-Web institucional para servicios de control de plagas en Concordia, Entre Ríos.
+Sitio de Concordia Control de Plagas, con servicios en Concordia, Entre Ríos.
 
 ## Contenido confirmado
 
-- Atención institucional.
+- Atención para escuelas, casas particulares, fábricas y otros espacios. Estos ejemplos no limitan las consultas.
 - Desratización, desinsectación, desinfección y control de murciélagos.
 - Zona: Concordia, Entre Ríos.
-- WhatsApp: +54 9 345 408-7566 y +54 9 345 434-1332.
+- WhatsApp: 3454 341 332 (+54 9 345 434-1332) y 3454 087 566 (+54 9 345 408-7566).
+- Identidad visual: verde claro con detalles amarillos y texto negro en superficies claras.
 
 ## Material visual
 
